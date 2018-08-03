@@ -9,6 +9,19 @@ You can set custom keybindings names, but you will need to add localization for 
 
 The game uses value from this field as localization key, so if you will not provide localization, it will be displayed "as is" (e.g. "name": "My Key" -> "My Key" in controls menu with any language).
 
+**Example**
+
+Line in "keybindings.json":
+
+`"mc_inventory": { "holder": "", "name": "key.backpack", "category": "mc.inventory", "key": 18, "mod": "", "enabled": true},`
+
+Line in lang file (e.g. "en_US.lang"):
+
+`key.backpack=Backpack`
+
+Result:
+![](https://github.com/AustereTony-MCMods/ReBind/blob/info/images/example_change_name.png)
+
 Changing Categories
 -----
 With this you can move keybindings to other categories or even create custom one.
