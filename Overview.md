@@ -3,7 +3,7 @@
 This clientside modification provides ability of ultimate control over any keybindings, vanilla or modded, via simple json config. Also there are some other useful options.
 
 Supported MC versions: 1.7.10, 1.8.9, 1.9.4, 1.10.2, 1.11.2, 1.12.2.
------
+
 Features
 -----
 For keybindings:
@@ -17,7 +17,7 @@ For keybindings:
 * Key combinations for 1.7.10 & 1.8.9
 
 And it will add keybindings for internal vanilla controls: Quit (Esc), Hide HUD (F1), Debug Screen (F3), Disable Shader (F4)(1.7.10, 1.8.9) and Narrator (CTRL+B)(1.12.2).
------
+
 Additional options
 -----
 * Disable player sprint
