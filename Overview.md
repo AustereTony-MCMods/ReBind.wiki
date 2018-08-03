@@ -2,6 +2,8 @@
 -----
 This clientside modification provides ability of ultimate control over any keybindings, vanilla or modded, via simple json config. Also there are some other useful options.
 
+With ReBind all non-vanilla keybindings will be moved to categories, called by mods names which adds thosekeybindings. Such categories will be sorted in alphabetical order.
+
 Supported MC versions: 1.7.10, 1.8.9, 1.9.4, 1.10.2, 1.11.2, 1.12.2.
 
 Features
@@ -18,7 +20,7 @@ For keybindings:
 
 And it will add keybindings for internal vanilla controls: Quit (Esc), Hide HUD (F1), Debug Screen (F3), Disable Shader (F4)(1.7.10, 1.8.9) and Narrator (CTRL+B)(1.12.2).
 
-Additional options
+Additional Options
 -----
 * Disable player sprint
 * Disable double tap forward sprint
